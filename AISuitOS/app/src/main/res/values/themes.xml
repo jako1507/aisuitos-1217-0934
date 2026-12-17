@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AiSuit" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF181715</item>
+        <item name="android:statusBarColor">#FF181715</item>
+        <item name="android:navigationBarColor">#FF181715</item>
+        <item name="android:colorAccent">#FFD97757</item>
+    </style>
+</resources>
